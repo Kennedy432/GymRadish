@@ -1,0 +1,11 @@
+function calculateProtein() {
+    // 1. Get the weight from the input box
+    let weight = document.getElementById("userWeight").value;
+    
+    // 2. Do the math (1.8g protein per kg for muscle growth)
+    let proteinGoal = weight * 1.8;
+    
+    // 3. Show the result on the screen
+    document.getElementById("resultDisplay").innerText = 
+        "Your daily goal: " + proteinGoal + "g of protein.";
+}
